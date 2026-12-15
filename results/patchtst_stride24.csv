@@ -1,0 +1,5 @@
+model,H,mse_OT,mae_OT,n_windows
+patchtst,96,0.0519,0.1714,117
+patchtst,192,0.068,0.1997,113
+patchtst,336,0.0822,0.2264,107
+patchtst,720,0.0998,0.2487,91

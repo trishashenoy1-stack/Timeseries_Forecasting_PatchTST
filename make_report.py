@@ -1,7 +1,7 @@
 """Build the final report from saved results only (nothing is trained or refit here).
 
 Reads:  results/baselines.csv, results/models.csv, results/arima.csv,
-        results/dlinear_stride24.csv (if present), results/predictions.npz
+        results/*_stride24.csv (any present), results/predictions.npz
 Writes: results/final_table.md
         results/figures/mse_all_by_horizon.png
         results/figures/mse_ot_by_horizon.png
@@ -69,9 +69,9 @@ def md_table(rows, metrics, extra=(), digits=3):
 
 # ---------------------------------------------------------------- tables
 full = read_rows(RES / "baselines.csv") + read_rows(RES / "models.csv")
-# every-24th windows: arima.csv (ARIMA + naive/seasonal/ridge) plus DLinear from
-# save_dlinear_stride24.py, scored on the same windows
-sub = read_rows(RES / "arima.csv") + read_rows(RES / "dlinear_stride24.csv")
+# every-24th windows: arima.csv (ARIMA + naive/seasonal/ridge) plus every
+# results/*_stride24.csv (e.g. DLinear, PatchTST), scored on the same windows
+sub = read_rows(RES / "arima.csv") + [r for p in sorted(RES.glob("*_stride24.csv")) for r in read_rows(p)]
 full_models = order({r["model"] for r in full})
 sub_models = order({r["model"] for r in sub})
 not_in_sub = [m for m in full_models if m not in sub_models]

@@ -14,7 +14,8 @@
     "ridge",
     "dlinear",
     "dlinear_revin",
-    "arima_112"
+    "arima_112",
+    "patchtst"
   ],
   "ot_train_mean": 17.12826156616211,
   "ot_train_std": 9.176490783691406,
