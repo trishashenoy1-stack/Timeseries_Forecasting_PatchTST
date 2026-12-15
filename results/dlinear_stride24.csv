@@ -1,0 +1,9 @@
+model,H,mse_OT,mae_OT,n_windows
+dlinear,96,0.1039,0.251,117
+dlinear_revin,96,0.0522,0.1742,117
+dlinear,192,0.1085,0.2491,113
+dlinear_revin,192,0.0679,0.1995,113
+dlinear,336,0.1741,0.3317,107
+dlinear_revin,336,0.0764,0.2174,107
+dlinear,720,0.4201,0.5587,91
+dlinear_revin,720,0.0973,0.2453,91
