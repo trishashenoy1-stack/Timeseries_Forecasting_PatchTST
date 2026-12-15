@@ -1,0 +1,83 @@
+{
+  "description": "OT forecasts in original units for 5 fixed test windows. Forecast for window i starts at row VAL_END + i; history = previous 336 rows.",
+  "L": 336,
+  "horizons": [
+    96,
+    192,
+    336,
+    720
+  ],
+  "VAL_END": 11520,
+  "models": [
+    "naive",
+    "seasonal_naive_24",
+    "ridge",
+    "dlinear",
+    "dlinear_revin",
+    "arima_112"
+  ],
+  "ot_train_mean": 17.12826156616211,
+  "ot_train_std": 9.176490783691406,
+  "windows": [
+    {
+      "window_index": 0,
+      "forecast_start_row": 11520,
+      "history_start": "2017-10-10 00:00:00",
+      "forecast_start": "2017-10-24 00:00:00",
+      "forecast_end": {
+        "H96": "2017-10-27 23:00:00",
+        "H192": "2017-10-31 23:00:00",
+        "H336": "2017-11-06 23:00:00",
+        "H720": "2017-11-22 23:00:00"
+      }
+    },
+    {
+      "window_index": 528,
+      "forecast_start_row": 12048,
+      "history_start": "2017-11-01 00:00:00",
+      "forecast_start": "2017-11-15 00:00:00",
+      "forecast_end": {
+        "H96": "2017-11-18 23:00:00",
+        "H192": "2017-11-22 23:00:00",
+        "H336": "2017-11-28 23:00:00",
+        "H720": "2017-12-14 23:00:00"
+      }
+    },
+    {
+      "window_index": 1080,
+      "forecast_start_row": 12600,
+      "history_start": "2017-11-24 00:00:00",
+      "forecast_start": "2017-12-08 00:00:00",
+      "forecast_end": {
+        "H96": "2017-12-11 23:00:00",
+        "H192": "2017-12-15 23:00:00",
+        "H336": "2017-12-21 23:00:00",
+        "H720": "2018-01-06 23:00:00"
+      }
+    },
+    {
+      "window_index": 1608,
+      "forecast_start_row": 13128,
+      "history_start": "2017-12-16 00:00:00",
+      "forecast_start": "2017-12-30 00:00:00",
+      "forecast_end": {
+        "H96": "2018-01-02 23:00:00",
+        "H192": "2018-01-06 23:00:00",
+        "H336": "2018-01-12 23:00:00",
+        "H720": "2018-01-28 23:00:00"
+      }
+    },
+    {
+      "window_index": 2160,
+      "forecast_start_row": 13680,
+      "history_start": "2018-01-08 00:00:00",
+      "forecast_start": "2018-01-22 00:00:00",
+      "forecast_end": {
+        "H96": "2018-01-25 23:00:00",
+        "H192": "2018-01-29 23:00:00",
+        "H336": "2018-02-04 23:00:00",
+        "H720": "2018-02-20 23:00:00"
+      }
+    }
+  ]
+}
