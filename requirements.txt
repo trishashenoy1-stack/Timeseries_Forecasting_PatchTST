@@ -99,6 +99,7 @@ six==1.17.0
 soupsieve==3.0.4
 stack-data==0.6.3
 statsmodels==0.15.0
+streamlit==1.68.0
 terminado==0.18.1
 threadpoolctl==3.7.0
 tinycss2==1.5.1
