@@ -1,4 +1,10 @@
 .venv/
+.venvsource/
+pyvenv.cfg
 data/
 __pycache__/
 .ipynb_checkpoints/
+*.pt
+*.pth
+checkpoints/
+.streamlit/secrets.toml
